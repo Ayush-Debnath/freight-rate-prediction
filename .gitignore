@@ -221,3 +221,76 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ==========================================
+# Freight Rate Prediction - Project Rules
+# ==========================================
+
+# Assessment datasets
+/data/*
+!/data/.gitkeep
+
+# Generated model artifacts
+/artifacts/models/*
+!/artifacts/models/.gitkeep
+
+# Generated evaluation metrics
+/artifacts/metrics/*
+!/artifacts/metrics/.gitkeep
+
+# Generated visualizations
+/artifacts/figures/*
+!/artifacts/figures/.gitkeep
+
+# Official scorer outputs
+/scorer_results/*
+!/scorer_results/.gitkeep
+
+# Generated submission predictions
+/validation_predictions.csv
+
+# Model serialization
+*.pkl
+*.pickle
+*.joblib
+*.cbm
+*.ubj
+*.onnx
+
+# Machine learning experiments
+catboost_info/
+lightning_logs/
+mlruns/
+wandb/
+optuna.db
+*.sqlite3
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Development caches
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+
+# Logs
+logs/
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# Original company-provided assessment materials
+/score.py
+/requirements.txt
