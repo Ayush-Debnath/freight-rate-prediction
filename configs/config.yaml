@@ -1,0 +1,23 @@
+project:
+  name: freight-rate-prediction
+  random_seed: 42
+
+paths:
+  data: data
+  manifest: configs/dataset_manifest.yaml
+  models: artifacts/models
+  metrics: artifacts/metrics
+  figures: artifacts/figures
+  reports: reports
+  scorer_results: scorer_results
+
+datasets:
+  development: train_test.csv
+  validation: validation.csv
+  prediction_template: validation_predictions_template.csv
+  december_inputs: december_chart_inputs.csv
+
+outputs:
+  validation_predictions: validation_predictions.csv
+  december_predictions: scorer_results/december_predictions.csv
+  december_chart: scorer_results/candidate_december.png
