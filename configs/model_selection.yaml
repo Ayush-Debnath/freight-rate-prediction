@@ -1,0 +1,25 @@
+version: 1
+benchmark_commit: "66c29db"
+selection_metric: mae
+tie_breakers: [worst_mae, model]
+evaluation_rows: 29222
+holdout:
+  train_end: "2025-08-31"
+  train_rows: 38477
+  start: "2025-09-01"
+  end: "2025-10-31"
+  rows: 9523
+  policy: report_only
+tracks:
+  validation:
+    market: true
+    primary: F10/price/EN-0.001-0.95
+    comparisons:
+      - F10/price/OLS
+      - F08/price/Ridge-1
+  december:
+    market: false
+    primary: F05/rpm/OLS
+    comparisons:
+      - F05/price/OLS
+      - F05/rpm/XGB-L2
